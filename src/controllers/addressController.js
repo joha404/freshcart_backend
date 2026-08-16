@@ -118,7 +118,7 @@ export async function updateAddress(req, res) {
   }
 }
 
-// Delete address
+// Delete addres
 export async function deleteAddress(req, res) {
   const { id } = req.params;
 
